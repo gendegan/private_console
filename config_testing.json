@@ -1,0 +1,10 @@
+{
+    "logger": {
+        "log_console": false,
+        "log_file_path": "logs",
+        "log_file_http": false,
+        "log_file_sql": false,
+        "log_file_info": false,
+        "log_file_error": false
+    }
+}
